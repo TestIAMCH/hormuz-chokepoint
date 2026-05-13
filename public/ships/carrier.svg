@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="50" viewBox="0 0 140 50">
+  <!-- Main hull -->
+  <path d="M136,25 L118,10 L8,12 L4,25 L8,38 L118,40 Z" fill="#1a3a1a" stroke="#00ff41" stroke-width="1.5"/>
+  <!-- Flight deck (wider, overhangs hull) -->
+  <rect x="10" y="7" width="120" height="36" fill="#22482a" rx="3"/>
+  <!-- Angled flight deck (port side) -->
+  <polygon points="40,7 100,7 118,16 98,24 40,24" fill="#1c3e24"/>
+  <!-- Runway centerlines -->
+  <line x1="16" y1="14" x2="122" y2="14" stroke="#4aff4a" stroke-width="0.7" stroke-dasharray="8,4" opacity="0.5"/>
+  <line x1="16" y1="36" x2="122" y2="36" stroke="#4aff4a" stroke-width="0.7" stroke-dasharray="8,4" opacity="0.5"/>
+  <!-- Island superstructure (starboard) -->
+  <rect x="80" y="30" width="36" height="14" fill="#2e6030" rx="2" stroke="#00cc33" stroke-width="0.8"/>
+  <!-- Radar mast -->
+  <circle cx="106" cy="37" r="4" fill="#3a8a3a"/>
+  <line x1="106" y1="30" x2="106" y2="26" stroke="#4aaa4a" stroke-width="1"/>
+  <line x1="102" y1="27" x2="110" y2="27" stroke="#4aaa4a" stroke-width="1.5"/>
+  <!-- Deck elevators -->
+  <rect x="20" y="8" width="14" height="10" fill="none" stroke="#3a7a3a" stroke-width="0.6"/>
+  <rect x="110" y="10" width="12" height="10" fill="none" stroke="#3a7a3a" stroke-width="0.6"/>
+  <!-- Hull outline -->
+  <path d="M136,25 L118,10 L8,12 L4,25 L8,38 L118,40 Z" fill="none" stroke="#00ff41" stroke-width="1.5"/>
+</svg>

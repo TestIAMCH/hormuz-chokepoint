@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="44" height="16" viewBox="0 0 44 16">
+  <!-- V-hull -->
+  <path d="M42,8 L32,2 L4,3 L2,8 L4,13 L32,14 Z" fill="#5c0a0a" stroke="#ff3a3a" stroke-width="1.2"/>
+  <!-- Deck -->
+  <polygon points="38,8 28,4 6,4.5 5,8 6,11.5 28,12" fill="#6e1010"/>
+  <!-- Cockpit -->
+  <rect x="22" y="5" width="10" height="6" fill="#8a1a1a" rx="1"/>
+  <!-- Windscreen -->
+  <line x1="22" y1="6" x2="32" y2="6" stroke="#ff6666" stroke-width="0.8" opacity="0.6"/>
+  <!-- Gun mount (bow) -->
+  <circle cx="37" cy="8" r="3" fill="#4a0000" stroke="#cc2222" stroke-width="0.8"/>
+  <rect x="37" y="7.2" width="5.5" height="1.6" fill="#cc2222"/>
+  <!-- Outboard engines -->
+  <rect x="3" y="4.5" width="3" height="3" fill="#7a1212" rx="0.5"/>
+  <rect x="3" y="8.5" width="3" height="3" fill="#7a1212" rx="0.5"/>
+  <!-- Wake -->
+  <line x1="2" y1="8" x2="0" y2="5" stroke="#ff3a3a" stroke-width="0.5" opacity="0.4"/>
+  <line x1="2" y1="8" x2="0" y2="11" stroke="#ff3a3a" stroke-width="0.5" opacity="0.4"/>
+</svg>

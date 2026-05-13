@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="30" viewBox="0 0 96 30">
+  <!-- Hull -->
+  <path d="M93,15 L76,5 L10,6 L4,15 L10,24 L76,25 Z" fill="#1c3d1c" stroke="#00ff41" stroke-width="1.2"/>
+  <!-- Deck plating -->
+  <line x1="20" y1="10" x2="70" y2="10" stroke="#2a5a2a" stroke-width="0.6"/>
+  <line x1="20" y1="20" x2="70" y2="20" stroke="#2a5a2a" stroke-width="0.6"/>
+  <!-- Superstructure (bridge) -->
+  <rect x="36" y="9" width="22" height="12" fill="#2e6030" rx="2"/>
+  <!-- Bridge windows -->
+  <rect x="44" y="10" width="10" height="3" fill="#4aaa4a" rx="1" opacity="0.8"/>
+  <!-- Combat mast -->
+  <polygon points="47,7 50,7 51,9 50,11 47,11 46,9" fill="#3a8a3a"/>
+  <!-- Harpoon launchers -->
+  <rect x="30" y="10" width="6" height="10" fill="#1a4a1a" rx="1"/>
+  <rect x="31" y="8" width="4" height="3" fill="#2a6a2a"/>
+  <!-- Mk75 gun mount (bow) -->
+  <circle cx="81" cy="15" r="5" fill="#1a4a1a" stroke="#00cc33" stroke-width="0.8"/>
+  <rect x="81" y="14" width="11" height="2" fill="#2a6a2a"/>
+  <!-- Helicopter deck (stern) -->
+  <rect x="7" y="10" width="14" height="10" fill="#112411" rx="1" stroke="#00aa22" stroke-width="0.5"/>
+  <line x1="7"  y1="15" x2="21" y2="15" stroke="#00ff41" stroke-width="0.5" stroke-dasharray="2,2"/>
+  <line x1="14" y1="10" x2="14" y2="20" stroke="#00ff41" stroke-width="0.5" stroke-dasharray="2,2"/>
+  <!-- Wake -->
+  <line x1="4" y1="15" x2="1" y2="12" stroke="#00ff41" stroke-width="0.4" opacity="0.3"/>
+  <line x1="4" y1="15" x2="1" y2="18" stroke="#00ff41" stroke-width="0.4" opacity="0.3"/>
+</svg>
